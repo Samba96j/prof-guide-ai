@@ -1,4 +1,6 @@
+```mermaid
 flowchart TB
+...
     classDef offline fill:#e0f2f1,stroke:#0f766e,color:#134e4a
     classDef serving fill:#e0e7ff,stroke:#4338ca,color:#1e1b4b
     classDef rag fill:#dcfce7,stroke:#15803d,color:#14532d
